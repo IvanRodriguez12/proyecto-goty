@@ -1,32 +1,6 @@
-﻿#CONFIGURACIÓN GENERAL
+﻿
+#CONFIGURACIÓN GENERAL
 define config.rollback_enabled = False
-
-#PERSONAJES
-define j = Character("Joaquín")
-define z = Character("???")
-
-#ESCENARIOS
-image fondo_negro = Solid("#000000")
-
-image ciudad:
-    "images/ciudad.png"
-    xysize (config.screen_width, config.screen_height)
-    fit "cover"
-    xalign 0.5
-    yalign 0.5
-
-image facultad:
-    "images/facultad.png"
-    xysize (config.screen_width, config.screen_height)
-    fit "cover"
-    xalign 0.5
-    yalign 0.5
-
-#SPRITES
-image joaquin:
-    "images/juaquin.png"
-    zoom 0.45
-
 
 #INTRODUCCIÓN
 label start:
@@ -79,4 +53,3 @@ label start:
     z "¿Querés un panchito?"
 
     return
-
