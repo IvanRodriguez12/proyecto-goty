@@ -5,7 +5,7 @@ init python:
 
 define config.rollback_enabled = False
 
-#INTRODUCCIÓN lol
+#INTRODUCCIÓN 
 label start:
 
     scene fondo_negro
@@ -32,7 +32,7 @@ label start:
 
     # Transición como difuminado.
     # Joaquín tiene una expresión preocupada.
-    play musica2 "audio/misterio.mp3" loop
+    play musica2 "audio/misterio.mp3" fadein 2.0 loop
 
     scene facultad:
         matrixcolor SaturationMatrix(0.0)
