@@ -30,7 +30,10 @@ label start:
     # Transición como difuminado.
     # Joaquín tiene una expresión preocupada.
 
-    scene facultad with dissolve
+    scene facultad:
+        matrixcolor SaturationMatrix(0.0)
+
+    with dissolve
 
     show joaquin at center
 
