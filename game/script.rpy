@@ -8,6 +8,13 @@ define config.rollback_enabled = False
 #INTRODUCCIÓN 
 label start:
 
+    $ nombre_jugador = renpy.input("¿Cómo te llamás?", length=10).strip()
+
+    if nombre_jugador == "":
+        $ nombre_jugador = "Francisco"
+    else:
+        $ nombre_jugador = nombre_jugador.capitalize()
+
     scene fondo_negro
 
     "Hay veces en que me cuesta creer la mala suerte que tengo."
