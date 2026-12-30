@@ -1,5 +1,8 @@
 ﻿
 #CONFIGURACIÓN GENERAL
+init python:
+    renpy.music.register_channel("musica2", "music", loop=True)
+
 define config.rollback_enabled = False
 
 #INTRODUCCIÓN lol
@@ -29,6 +32,7 @@ label start:
 
     # Transición como difuminado.
     # Joaquín tiene una expresión preocupada.
+    play musica2 "audio/misterio.mp3" loop
 
     scene facultad:
         matrixcolor SaturationMatrix(0.0)
@@ -42,6 +46,8 @@ label start:
     "Me susurró, como si no quisiera que nadie más se enterara, aunque al final todos lo hicieron."
 
     j "Su hermana, María, desapareció. Todavía no la encuentran, es terrible."
+
+    stop musica2 fadeout 2.0
 
     scene fondo_negro with Dissolve(2.5)
 
