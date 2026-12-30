@@ -2,7 +2,7 @@
 #CONFIGURACIÓN GENERAL
 define config.rollback_enabled = False
 
-#INTRODUCCIÓN
+#INTRODUCCIÓN lol
 label start:
 
     scene fondo_negro
