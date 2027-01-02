@@ -25,9 +25,15 @@ label start:
 
     "Eran las 23:15 cuando salí de la facultad para volver caminando a mi casa, que está en un pueblo fuera de la ciudad."
 
-    "Perdí mi SUBE en el colectivo de ida (me di cuenta al salir de la facultad, cuando revisé mis bolsillos), mi celular se apagó apenas crucé una cuadra y no traje mis llaves."
+    "Suelo tomar el colectivo o pedir un Uber que me acerque. Volver a pie siempre será mi última opción."
 
-    "Como era tarde y ninguno de mis compañeros vivía por esa parte, nadie quería acompañarme. Por eso terminé volviendo solo."
+    "Pero está noche fue diferente."
+
+    "Perdí la SUBE en el viaje de ida (me di cuenta al bajar, cuando revisé los bolsillos), el celular se me había quedado sin batería y, para colmo, me había olvidado las llaves en mi casa."
+
+    "Ninguno de mis compañeros vive por esa zona, y tampoco hablo tanto con ellos como para pedirles que me acerquen."
+    
+    "Supongo que por eso es importante hacer contactos."
 
     # Cambiar el fondo de ciudad
 
@@ -35,7 +41,7 @@ label start:
 
     "Mi mamá diría que fue una noche preciosa, con la brisa fresca y una luna tan bonita; ¿cómo no lo diría?"
 
-    "Seguí adelante. Recordé que Joaquín me había contado algo antes de la segunda clase."
+    "Y mientras caminaba, recordé que Joaquín me había contado algo antes de la segunda clase."
 
     # Transición como difuminado.
     # Joaquín tiene una expresión preocupada.
@@ -52,20 +58,34 @@ label start:
 
     "Me susurró, como si no quisiera que nadie más se enterara, aunque al final todos lo hicieron."
 
-    j "Su hermana, María, desapareció. Todavía no la encuentran, es terrible."
+    j "Resulta que desapareció… Nadie sabe qué está pasando."
+
+    p "¿Ella también? Ya es la tercera…"
+
+    "Por mucho que investigaran, nunca encontraban nada. Aparte de que eran estudiantes, no había ninguna relación entre los desaparecidos."
+
+    "Y los profesores, directivos, entre otros, no parecían darle mucha importancia. Casi parecía que querían que ignoráramos lo que estaba pasando."
+
+    j "Capaz me retiro temprano hoy. No quiero tener ningún problema con eso…"
+
+    p "¿Eh? ¿Me vas a dejar solo?"
+
+    j "..."
+
+    j "No es mi problema."
+
+    "Tal vez debería haber sido un mejor amigo con mis compañeros…"
 
     stop musica2 fadeout 2.0
 
     scene fondo_negro with Dissolve(2.5)
 
-    "Me sentí muy mal cuando lo escuché y había varios que estaban inquietos por esto."
+    "Me sentí muy mal de ser dejado de lado por el único compañero con el que hablaba."
 
-    "No era la primera: otros alumnos de la facultad habían ido desapareciendo en las últimas semanas."
-
-    "La policía supuestamente no había podido encontrar a ninguno, ni siquiera al responsable."
+    "También me daba miedo lo de las desapariciones. Muchos estaban inquietos por eso."
 
     "Sea quien sea, deseé que lo encontraran pronto. Sobre todo, porque no quería ser el siguiente."
 
     z "¿Querés un panchito?"
-
+    
     return
