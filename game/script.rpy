@@ -8,7 +8,9 @@ define config.rollback_enabled = False
 #INTRODUCCIÓN 
 label start:
 
-    $ nombre_jugador = renpy.input("¿Cómo te llamás?", length=10).strip()
+    call screen pedir_nombre
+
+    $ nombre_jugador = _return.strip()
 
     if nombre_jugador == "":
         $ nombre_jugador = "Francisco"

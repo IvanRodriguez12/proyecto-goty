@@ -1622,3 +1622,51 @@ style slider_vbox:
 style slider_slider:
     variant "small"
     xsize 900
+
+ # Aca ivan esta el codigo que agregue para el cuadro de doki doki
+
+screen pedir_nombre():
+
+    modal True
+    default nombre = ""
+
+    add Solid("#00000066")
+
+    frame:
+        xalign 0.5
+        yalign 0.5
+
+        xsize 460
+        ysize 340
+
+        background Solid("#080808")
+        padding (30, 30)
+
+        vbox:
+            xalign 0.5
+            yalign 0.5
+            spacing 35
+
+            text "Cual es tu Nombre?":
+                size 32
+                color "#e60202"
+                xalign 0.5
+
+            input:
+                value ScreenVariableInputValue("nombre")
+                length 10
+                pixel_width 350
+                size 28
+                color "#e60707"
+                xalign 0.5
+                text_align 0.5
+
+            textbutton "Aceptar":
+                xalign 0.5
+                text_size 28
+                text_color "#ec0303"
+                background Solid("#050504")
+                hover_background Solid("#020202")
+                padding (35, 12)
+
+                action Return(nombre)
